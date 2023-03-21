@@ -1,0 +1,12 @@
+# Bem vindo(a) ao projeto WVTOOL!
+
+## Relatório Semana 1 16/03/2023
+
+Nomes: Allan, Eduardo e Mariana
+Professor: Eduardo Bezerra
+Matéria: Projeto e Construção de Sistemas
+
+
+Relatório 
+A primeira tarefa que fizermos foi dividir os temas e a divisão ficou da seguinte maneira: Wint ficou com Allan José, Aerosol ficou com a Mariana Wener e Seasurface Eduardo Tadashi.  O aluno Gustavo Pereira Pettine decidiu ficar em outro grupo. Foi feito a criação branch para cada tema deste projeto. Tivermos que estudar as bibliotecas do python recomendas que para maioria dos membros do grupo era pouco conhecido, principalmente as bibliotecas folium e numpy. Ainda estamos aprendendo sobre Docker a partir do vídeo recomendado pelo professor, pois, não tinhamos conhecimento nenhum sobre Docker. Já clonamos o repositorio do projeto para nossa máquina local, entretanto, estamos com dificuldade de rodar o código devido ao fato que o frontend foi feito usando angular com typescript. Os próximos passos é conseguir rodar o código nas nossas máquinas locais e fazer o Gráfico de Gantt. Entramos em contato com um membro antigo do grupo para tirar dúvidas do trabalho, pois não não temos certeza qual é branch mais atualizada, já que a master não possui backend.
+
