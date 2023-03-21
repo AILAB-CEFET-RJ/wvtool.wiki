@@ -1,6 +1,8 @@
 # Bem vindo(a) ao projeto WVTOOL!
 
-## Relatório Semana 1 16/03/2023
+## Relatórios Semanais
+
+### Semana 1 16/03/2023
 
 Nomes: Allan, Eduardo e Mariana
 Professor: Eduardo Bezerra
