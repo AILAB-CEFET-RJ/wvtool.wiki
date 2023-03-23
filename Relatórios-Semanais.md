@@ -17,3 +17,11 @@ Link da documentação da ferramenta SeaSurface:
 [Link documentação da ferramenta SeaSurface](https://towardsdatascience.com/monitoring-sea-surface-temperature-at-the-global-level-with-gee-1d7349c7da6)
 
 [Link 2 documentação da ferramenta SeaSurface](https://ocean-temperature-monitoring-bryanrvallejo.streamlit.app/)
+
+### Semana 2 23/03/2023 Reunião de dúvidas presencial.
+
+Relatório :
+Dúvidas para tirar com o professor:
+* Aonde baixar o arquivo de dados de satélite
+* Obter acesso ao issues do projeto
+Planejamento da semana: Conseguir configurar o ambiente de todos os membros do grupo, e começar o desenvolvimento das ferramentas em suas respectivas branches
