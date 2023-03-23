@@ -24,4 +24,5 @@ Relatório :
 Dúvidas para tirar com o professor:
 * Aonde baixar o arquivo de dados de satélite
 * Obter acesso ao issues do projeto
-Planejamento da semana: Conseguir configurar o ambiente de todos os membros do grupo, e começar o desenvolvimento das ferramentas em suas respectivas branches
+**Planejamento da semana: **
+* Conseguir configurar o ambiente de todos os membros do grupo, e começar o desenvolvimento das ferramentas em suas respectivas branches
