@@ -26,3 +26,10 @@ Dúvidas para tirar com o professor:
 * Obter acesso ao issues do projeto.
 Planejamento da semana: 
 * Conseguir configurar o ambiente de todos os membros do grupo, e começar o desenvolvimento das ferramentas em suas respectivas branches
+
+Resumo da semana  13/04/2023 
+Nesta semana finalizamos os estudos das bibliotecas do python e finalizarmos o frontend do projeto. Em seguida estudamos o código do colab que professor disponibilizou. Tivermos a princípio uma certa dificuldade em compreender o código do colab e entender AWS. Depois de finalizar esta etapa fomos tentar rodar o mesmo código do colab, mas, mudando o banco de dados utilizado no código do colab. Cada membro do grupo executou suas respectivas ferramentas. Depois fizermos uma análise dos dados dos respectivos bancos de dados. 
+Próximas etapas:
+Terminar de analisar os dados fornecido pelos bancos de dados da GOES;
+Terminar o Gráfico de Gantt;
+Mostrar para professor o funcionamento do código e conversar com o professor as próximas etapas do projeto;
